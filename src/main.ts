@@ -69,7 +69,7 @@ for(const feed of feeds) {
 
     for(const e of parsed.entries) {
       const data: FeedData = {
-        url: e.links[0].href ?? "",
+        url: e.links?.[0]?.href ?? "",
         description: e?.description?.value ?? ""
       }
 
