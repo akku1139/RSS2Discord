@@ -31,7 +31,7 @@ export default makeFeeds({
   icon: "https://avatars.githubusercontent.com/u/151507869?s=200&v=4",
   builder: catalogBuilder(
     id => "https://commandcode.ai/models/" + id.replace(/^[^/]+\//, "") // スラッシュ以前を削除
-      .replace(/[.:]/g, '-') // ドットとコロンをハイフンに置換),
+      .replace(/[.:]/g, '-') // ドットとコロンをハイフンに置換,
       .toLowerCase()
   ),
 }, {
